@@ -1,0 +1,16 @@
+# Secrets -- never commit real credentials
+.env
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local data / logs / generated reports
+data/*.db
+logs/*.log
+reports/
+
+# OS / editor
+.DS_Store
+.vscode/
